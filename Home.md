@@ -4,7 +4,7 @@ Welcome to the OceanStar wiki!
 
 [🐟 Ocean Star Seafood Live 🦀](https://oceanstar.herokuapp.com/#/)
 
-+ [MVP list](https://github.com/bbowen1036/aA_fullstack_project/wiki/MVP)
++ [MVP list](https://github.com/bbowen1036/OceanStar/wiki/MVP)
 + [Schema](https://github.com/bbowen1036/OceanStar/wiki/Database-Schema)
 + [State Shape](https://github.com/bbowen1036/aA_fullstack_project/wiki/State-Shape)
 + [Backend Routes](https://github.com/bbowen1036/OceanStar/wiki/Backend-Routes)
