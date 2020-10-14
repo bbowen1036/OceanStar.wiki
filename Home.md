@@ -7,5 +7,5 @@ Welcome to the OceanStar wiki!
 + [MVP list](https://github.com/bbowen1036/aA_fullstack_project/wiki/MVP)
 + [Schema](https://github.com/bbowen1036/aA_fullstack_project/wiki/Database-Schema)
 + [State Shape](https://github.com/bbowen1036/aA_fullstack_project/wiki/State-Shape)
-+ [Backend Routes](https://github.com/bbowen1036/aA_fullstack_project/wiki/Backend-Routes)
++ [Backend Routes](https://github.com/bbowen1036/OceanStar/wiki/Backend-Routes)
 + [Frontend Routes](https://github.com/bbowen1036/aA_fullstack_project/wiki/Frontend-Routes)
