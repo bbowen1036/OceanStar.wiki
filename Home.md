@@ -8,4 +8,4 @@ Welcome to the OceanStar wiki!
 + [Schema](https://github.com/bbowen1036/OceanStar/wiki/Database-Schema)
 + [State Shape](https://github.com/bbowen1036/aA_fullstack_project/wiki/State-Shape)
 + [Backend Routes](https://github.com/bbowen1036/OceanStar/wiki/Backend-Routes)
-+ [Frontend Routes](https://github.com/bbowen1036/aA_fullstack_project/wiki/Frontend-Routes)
++ [Frontend Routes](https://github.com/bbowen1036/OceanStar/wiki/Frontend-Routes)
